@@ -1,6 +1,9 @@
 Ejercicio 2: Simple Article Listing
-Nombre: Axel Johab Rodriguez Ortiz
-Número de Control:23151212
+
+
+
+Nombre:Damian Alexander Diaz Piña
+Número de Control:23151247
 
 
 📝 Descripción
